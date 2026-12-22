@@ -1,7 +1,7 @@
 // Reads everything the profile shows from GitHub and the portfolio repo, and writes data/profile.json.
 // No dependencies. Needs Node 24+ and GITHUB_TOKEN (or a signed-in `gh` when run locally).
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
@@ -227,5 +227,6 @@ const out = {
   activeDays: days.filter((d) => d.contributionCount).length,
   repoCount: repos.length, honors, tech, featured, order: ranked.map((r) => r.repo), repos,
 }
+mkdirSync(join(root, 'data'), { recursive: true }) // not in git, so a fresh checkout has no such folder
 writeFileSync(join(root, 'data/profile.json'), JSON.stringify(out))
 console.log(`${repos.length} repos, ${repos.reduce((n, r) => n + r.commits.length, 0)} commits, ${honors.length} honors, featured: ${featured.join(', ')}`)
