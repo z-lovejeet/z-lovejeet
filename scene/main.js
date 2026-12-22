@@ -182,7 +182,7 @@ const SECTIONS = {
     },
   },
   days: {
-    seconds: 24,
+    seconds: 60,
     html: () => `<section class="days"><h2>Day by day</h2><p class="sub" style="max-width:none">Every bar is one day. The taller the bar, the more I contributed.</p>
       <p class="front"></p><dl><div><dt>Busiest day</dt><dd class="accent">${long(best.date)}, ${plural(best.count, 'contribution')}</dd></div>
       <div><dt>Longest streak</dt><dd>${plural(streak, 'day')} in a row</dd></div><div><dt>Active days</dt><dd>${data.activeDays} of the last ${data.days.length}</dd></div></dl></section>`,

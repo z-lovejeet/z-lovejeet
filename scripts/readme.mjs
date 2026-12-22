@@ -13,15 +13,23 @@ const byRepo = Object.fromEntries(d.repos.map((r) => [r.repo, r]))
 const busiest = d.days.reduce((a, b) => (b.count > a.count ? b : a))
 const used = []
 
-/** An image that is a link. Phones get their own layout; people who prefer less motion get the still. */
-function shot(name, href, alt, { film = false } = {}) {
-  const url = (n) => { used.push(n); return `${base}/${n}.webp` }
+/**
+ * An image that is a link. Phones get their own layout; people who prefer less motion get the still.
+ * `video` films are AVIF, and a browser that cannot show those gets the still too.
+ */
+function shot(name, href, alt, { film = false, video = false } = {}) {
+  const url = (file) => { used.push(file); return `${base}/${file}` }
+  const phone = '(max-width: 640px)', calm = '(prefers-reduced-motion: reduce)'
+  const source = (media, file) => `<source${media ? ` media="${media}"` : ''}${file.endsWith('.avif') ? ' type="image/avif"' : ''} srcset="${url(file)}">`
+  const image = (n) => `${n}${video ? '-still' : ''}.webp`
   const sources = [
-    film && ['(max-width: 640px) and (prefers-reduced-motion: reduce)', `m-${name}-still`],
-    ['(max-width: 640px)', `m-${name}`],
-    film && ['(prefers-reduced-motion: reduce)', `${name}-still`],
-  ].filter(Boolean).map(([media, n]) => `<source media="${media}" srcset="${url(n)}">`).join('')
-  return `<a href="${attr(href)}"><picture>${sources}<img src="${url(name)}" width="100%" align="top" alt="${attr(alt)}"></picture></a>`
+    (film || video) && [`${phone} and ${calm}`, `m-${name}-still.webp`],
+    video && [phone, `m-${name}.avif`],
+    [phone, image(`m-${name}`)],
+    (film || video) && [calm, `${name}-still.webp`],
+    video && ['', `${name}.avif`],
+  ].filter(Boolean).map((s) => source(...s)).join('')
+  return `<a href="${attr(href)}"><picture>${sources}<img src="${url(image(name))}" width="100%" align="top" alt="${attr(alt)}"></picture></a>`
 }
 
 const scenes = [
@@ -34,7 +42,7 @@ const scenes = [
     return shot(`honors-${i}`, h.link || r?.demo || r?.url || site, `${h.date}: ${h.award}, ${h.title}${h.project ? `, for ${h.project}` : ''}`)
   })] : []),
   shot('year', github, `${d.contributions.toLocaleString('en-US')} contributions in the last year, drawn as one moon for each week. The fuller the moon, the busier the week.`, { film: true }),
-  shot('days', github, `Every day of the last year as a bar in a ring around the Moon. Busiest day: ${busiest.date}, with ${busiest.count} contributions. Active on ${d.activeDays} of ${d.days.length} days.`, { film: true }),
+  shot('days', github, `Every day of the last year as a bar in a ring around the Moon. Busiest day: ${busiest.date}, with ${busiest.count} contributions. Active on ${d.activeDays} of ${d.days.length} days.`, { video: true }),
   shot('stack', `${github}?tab=repositories`, `What I build with, by number of repositories. ${d.stack.map((g) => `${g.name}: ${g.items.map((t) => `${t.name} ${t.count}`).join(', ')}`).join('. ')}.`),
   shot('contact-head', site, `Get in touch. ${[d.status, d.location].filter(Boolean).join('. ')}.`),
   ...d.links.map((l, i) => shot(`contact-${i}`, l.url, `${l.name}: ${l.label}`)),
@@ -42,7 +50,7 @@ const scenes = [
 ]
 
 if (process.argv.includes('--check')) {
-  const missing = used.filter((n) => !existsSync(join(root, 'dist', `${n}.webp`)))
+  const missing = used.filter((n) => !existsSync(join(root, 'dist', n)))
   if (missing.length) throw new Error(`Not rendered: ${missing.join(', ')}`)
 }
 
