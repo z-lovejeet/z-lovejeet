@@ -1,0 +1,27 @@
+{
+  "Interfaces": {
+    "React": ["react"], "Next.js": ["next"], "Tailwind CSS": ["tailwindcss"], "Vite": ["vite"], "Three.js": ["three"],
+    "React Three Fiber": ["@react-three/fiber"], "Framer Motion": ["framer-motion", "motion"], "GSAP": ["gsap"], "Zustand": ["zustand"],
+    "Devvit": ["@devvit/web", "devvit"], "Vue": ["vue"], "Nuxt": ["nuxt"], "Svelte": ["svelte"], "SvelteKit": ["@sveltejs/kit"], "Angular": ["@angular/core"],
+    "Astro": ["astro"], "Remix": ["@remix-run/react"], "SolidJS": ["solid-js"], "React Native": ["react-native"], "Expo": ["expo"], "Redux": ["@reduxjs/toolkit", "redux"],
+    "D3": ["d3"], "Electron": ["electron"], "Tauri": ["@tauri-apps/api"], "Phaser": ["phaser"], "PixiJS": ["pixi.js"], "Streamlit": ["streamlit"], "Gradio": ["gradio"]
+  },
+  "AI and data": {
+    "Gemini": ["@google/genai", "@google/generative-ai", "google-genai", "google-generativeai", "langchain-google-genai", "@ai-sdk/google"],
+    "Groq": ["groq-sdk", "groq", "langchain-groq", "@langchain/groq", "@ai-sdk/groq"], "OpenAI": ["openai", "langchain-openai", "@langchain/openai", "@ai-sdk/openai"],
+    "Claude": ["@anthropic-ai/sdk", "anthropic", "langchain-anthropic", "@langchain/anthropic", "@ai-sdk/anthropic", "@anthropic-ai/claude-agent-sdk", "claude-agent-sdk"],
+    "Vercel AI SDK": ["ai"], "LangGraph": ["@langchain/langgraph", "langgraph"], "LangChain": ["langchain"], "LlamaIndex": ["llama-index", "llamaindex"], "CrewAI": ["crewai"],
+    "Google ADK": ["google-adk"], "MCP": ["@modelcontextprotocol/sdk", "mcp", "fastmcp"], "Ollama": ["ollama"], "PyTorch": ["torch"], "TensorFlow": ["tensorflow", "@tensorflow/tfjs"],
+    "Keras": ["keras"], "Transformers": ["transformers", "@huggingface/transformers"], "Sentence Transformers": ["sentence-transformers"], "MediaPipe": ["mediapipe", "@mediapipe/tasks-vision"],
+    "OpenCV": ["opencv-python", "opencv-python-headless"], "scikit-learn": ["scikit-learn"], "XGBoost": ["xgboost"], "pandas": ["pandas"], "Polars": ["polars"], "NumPy": ["numpy"],
+    "Chroma": ["chromadb"], "Pinecone": ["pinecone", "@pinecone-database/pinecone"], "Qdrant": ["qdrant-client", "@qdrant/js-client-rest"], "FAISS": ["faiss-cpu"]
+  },
+  "Servers and storage": {
+    "FastAPI": ["fastapi"], "Spring Boot": ["spring-boot", "org.springframework.boot"], "Express": ["express"], "Hono": ["hono"], "NestJS": ["@nestjs/core"], "Fastify": ["fastify"],
+    "Flask": ["flask"], "Django": ["django"], "tRPC": ["@trpc/server"], "GraphQL": ["graphql"], "Socket.IO": ["socket.io"],
+    "PostgreSQL": ["postgresql", "pg", "postgres", "psycopg2-binary", "psycopg", "asyncpg", "@neondatabase/serverless"], "Supabase": ["@supabase/supabase-js", "supabase"],
+    "Firebase": ["firebase", "firebase-admin"], "MongoDB": ["mongodb", "mongoose", "pymongo", "motor"], "MySQL": ["mysql2", "mysql-connector-python", "pymysql"], "Redis": ["redis", "ioredis", "@upstash/redis"],
+    "SQLite": ["better-sqlite3", "aiosqlite"], "Prisma": ["prisma", "@prisma/client"], "Drizzle": ["drizzle-orm"], "SQLAlchemy": ["sqlalchemy"], "Convex": ["convex"],
+    "Celery": ["celery"], "BullMQ": ["bullmq"], "Kafka": ["kafkajs", "kafka-python"], "Stripe": ["stripe"], "Docker": []
+  }
+}

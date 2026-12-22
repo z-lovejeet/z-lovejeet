@@ -1,0 +1,76 @@
+name: Profile
+
+# Every night: read GitHub, film the scenes again, publish the images and the README.
+on:
+  schedule:
+    - cron: "7 19 * * *" # 00:37 in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scene/**, scripts/**, config.json, package-lock.json, .github/workflows/profile.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: node scripts/collect.mjs
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - uses: actions/upload-artifact@v7
+        with: { name: data, path: data/profile.json, retention-days: 7 }
+
+  film:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      matrix: { layout: [desktop, phone] }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - uses: actions/download-artifact@v8
+        with: { name: data, path: data }
+      - run: node scripts/film.mjs --${{ matrix.layout }} --workers 2
+      - uses: actions/upload-artifact@v7
+        with: { name: "film-${{ matrix.layout }}", path: dist, retention-days: 7 }
+
+  publish:
+    needs: film
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v8
+        with: { name: data, path: data }
+      - uses: actions/download-artifact@v8
+        with: { pattern: film-*, path: dist, merge-multiple: true }
+      - run: node scripts/readme.mjs --check
+      - name: Publish
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Images live on their own branch with no history, so the repository stays small.
+          git -C dist init -q -b render
+          git -C dist add -A
+          git -C dist commit -qm "Render $(date -u +%F)"
+          git -C dist push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" render
+          git add README.md
+          git diff --cached --quiet || git commit -qm "Update profile"
+          git push -q

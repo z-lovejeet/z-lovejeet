@@ -1,109 +1,54 @@
-<!--
-  LOVEJEET SINGH — GitHub Profile
-  Setup: Copy README.md + assets/ folder + .github/workflows/snake.yml
-  into the z-lovejeet/z-lovejeet repository.
--->
+<!-- Written by scripts/readme.mjs every night. Edits here are overwritten: change scene/, scripts/ or config.json instead. -->
+<p><a href="https://lovejeet.dev"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-hero-still.webp"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-hero.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/hero-still.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/hero.webp" width="100%" align="top" alt="Lovejeet Singh, Agentic AI &amp; Systems Engineer. The Moon runs through its phases and ends in a total eclipse, with the Milky Way behind it."></picture></a>
+<a href="https://github.com/z-lovejeet?tab=repositories"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-head.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-head.webp" width="100%" align="top" alt="Projects"></picture></a>
+<a href="https://emo-lens-navy.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-0.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-0.webp" width="100%" align="top" alt="EmoLens: AI Body-to-Emotion Translator for Neurodivergent Youth"></picture></a>
+<a href="https://career-coach-snowy.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-1.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-1.webp" width="100%" align="top" alt="CareerAI: Agentic AI Career Mentor: 7 autonomous agents for placement prep"></picture></a>
+<a href="https://lumos-mauve.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-2.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-2.webp" width="100%" align="top" alt="Lumos: AI-Powered Academic Operating System: “Google Maps + Jarvis” for students"></picture></a>
+<a href="https://fulltape.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-3.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-3.webp" width="100%" align="top" alt="FullTape: Trace an edited speech clip to its original and hear what was removed. Runs in your browser"></picture></a>
+<a href="https://pathfinding-visualizer-flax-one.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-4.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-4.webp" width="100%" align="top" alt="Pathfinding Visualizer: Interactive 3D pathfinding visualizer &amp; maze generation explorer"></picture></a>
+<a href="https://aether-wine-ten.vercel.app"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-5.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-5.webp" width="100%" align="top" alt="Aether: Turn Messy Notes into Permanent Understanding in 14 Seconds"></picture></a>
+<a href="https://github.com/z-lovejeet?tab=repositories"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-projects-tail.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/projects-tail.webp" width="100%" align="top" alt=""></picture></a>
+<a href="https://lovejeet.dev"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-honors-head.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/honors-head.webp" width="100%" align="top" alt="Honors"></picture></a>
+<a href="https://med.stanford.edu/neurodiversity.html"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-honors-0.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/honors-0.webp" width="100%" align="top" alt="Sept 2026: Selected Project (EmoLens), Stanford Neurodiversity Summit 2026, for EmoLens"></picture></a>
+<a href="https://emo-lens-navy.vercel.app/"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-honors-1.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/honors-1.webp" width="100%" align="top" alt="Aug 2026: Grand Prize Winner ($1,000 Cash Prize), IncludAI: The Neurodiversity Hackathon, for EmoLens"></picture></a>
+<a href="https://career-coach-snowy.vercel.app/"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-honors-2.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/honors-2.webp" width="100%" align="top" alt="2026: Winner — 1st Place, Geekverse Hackathon, for CareerAI"></picture></a>
+<a href="https://lovejeet.dev"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-honors-3.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/honors-3.webp" width="100%" align="top" alt="2026: 1st Runner-up, Web Builders Arena"></picture></a>
+<a href="https://github.com/z-lovejeet"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-year-still.webp"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-year.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/year-still.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/year.webp" width="100%" align="top" alt="2,644 contributions in the last year, drawn as one moon for each week. The fuller the moon, the busier the week."></picture></a>
+<a href="https://github.com/z-lovejeet"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-days-still.webp"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-days.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/days-still.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/days.webp" width="100%" align="top" alt="Every day of the last year as a bar in a ring around the Moon. Busiest day: 2026-10-25, with 61 contributions. Active on 187 of 367 days."></picture></a>
+<a href="https://github.com/z-lovejeet?tab=repositories"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-stack.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/stack.webp" width="100%" align="top" alt="What I build with, by number of repositories. Languages: TypeScript 20, Python 12, JavaScript 6, C++ 1, Dart 1, Java 1, Kotlin 1. Interfaces: React 19, Tailwind CSS 15, Next.js 12, Framer Motion 11, Vite 10, Zustand 7, React Three Fiber 4, Three.js 4, GSAP 3. AI and data: Groq 10, Gemini 8, LangGraph 4, NumPy 4, pandas 3, scikit-learn 3, FAISS 1, Google ADK 1, LangChain 1. Servers and storage: FastAPI 8, PostgreSQL 7, Supabase 7, Docker 4, Firebase 3, Hono 2, SQLAlchemy 2, Drizzle 1, Express 1."></picture></a>
+<a href="https://lovejeet.dev"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-head.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-head.webp" width="100%" align="top" alt="Get in touch. Open to opportunities. Punjab, India."></picture></a>
+<a href="https://lovejeet.dev"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-0.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-0.webp" width="100%" align="top" alt="Portfolio: lovejeet.dev"></picture></a>
+<a href="mailto:lovejeet1225@gmail.com"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-1.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-1.webp" width="100%" align="top" alt="Email: lovejeet1225@gmail.com"></picture></a>
+<a href="https://www.instagram.com/z.lovejeet"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-2.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-2.webp" width="100%" align="top" alt="Instagram: @z.lovejeet"></picture></a>
+<a href="https://discord.com/users/1169526045792288849"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-3.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-3.webp" width="100%" align="top" alt="Discord: Message me"></picture></a>
+<a href="https://lovejeet.dev"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/m-contact-tail.webp"><img src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/render/contact-tail.webp" width="100%" align="top" alt="Earth rising over the Moon"></picture></a></p>
 
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Lovejeet Singh — Agentic AI and Systems Engineer" />
-</p>
-
-<p align="center">
-  <a href="mailto:lovejeet1225@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" height="22" alt="Email" />
-  </a>
-  &emsp;
-  <a href="https://www.instagram.com/z.lovejeet">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" height="22" alt="Instagram" />
-  </a>
-  &emsp;
-  <a href="https://discord.com/users/1169526045792288849">
-    <img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white" height="22" alt="Discord" />
-  </a>
-</p>
-
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-<br>
-
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-
-<p align="center">
-  <img src="./assets/terminal-about.svg" width="100%" alt="About" />
-</p>
-
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<details>
+<summary>All 21 projects, with demos and source code</summary>
 <br>
 
-<!-- ═══════════════════════════ STATUS ═══════════════════════════ -->
+- **EmoLens**: AI Body-to-Emotion Translator for Neurodivergent Youth. <a href="https://emo-lens-navy.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/EmoLens">Source</a>
+- **CareerAI**: Agentic AI Career Mentor: 7 autonomous agents for placement prep. <a href="https://career-coach-snowy.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/career-coach">Source</a>
+- **Lumos**: AI-Powered Academic Operating System: “Google Maps + Jarvis” for students. <a href="https://lumos-mauve.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/lumos">Source</a>
+- **FullTape**: Trace an edited speech clip to its original and hear what was removed. Runs in your browser. <a href="https://fulltape.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/fulltape">Source</a>
+- **Pathfinding Visualizer**: Interactive 3D pathfinding visualizer &amp; maze generation explorer. <a href="https://pathfinding-visualizer-flax-one.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/Pathfinding-Visualizer">Source</a>
+- **Aether**: Turn Messy Notes into Permanent Understanding in 14 Seconds. <a href="https://aether-wine-ten.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/Aether">Source</a>
+- **Walkies**: A daily dog walk on Reddit. <a href="https://developers.reddit.com/apps/walkies-daily">Demo</a>, <a href="https://github.com/z-lovejeet/walkies-daily">Source</a>
+- **Drift**: A daily hot-air-balloon game for Reddit, built with Devvit Web. <a href="https://www.reddit.com/r/drift_balloon_dev">Demo</a>, <a href="https://github.com/z-lovejeet/drift-balloon">Source</a>
+- **StormAPI**: High-performance, real-time API load testing &amp; monitoring platform. <a href="https://github.com/z-lovejeet/stormapi">Source</a>
+- **MedLens Private**: Understand your blood report. Keep control of the record. <a href="https://med-lens-one.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/MedLens">Source</a>
+- **BiteIQ**: Precision Clinical Nutrition Engine, AI Plate Vision, Intelligent Food Scanner. <a href="https://pack-drishti.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/PackDrishti">Source</a>
+- **TerraLens**: A reproducible EuroSAT research workbench: label-blind PCA, t-SNE and K-Means. <a href="https://github.com/z-lovejeet/terralens">Source</a>
+- **CarbonShift**: AI Energy Planning &amp; Emissions Transparency. <a href="https://carbonshift-mocha.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/CarbonShift">Source</a>
+- **UnBill**: Understand the charge. Know what to ask. Keep the next step clear. <a href="https://unbill-delta.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/UnBill">Source</a>
+- **StreamSense**: AI-powered smart triage for citizen science stream monitoring. <a href="https://stream-sense-eight.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/StreamSense">Source</a>
+- **AskKin**: Private, screen-free family tech help and moment-of-action scam shield. <a href="https://github.com/z-lovejeet/askkin">Source</a>
+- **HackScout**: Agent skills that find the hackathon idea most likely to win, for any theme. <a href="https://github.com/z-lovejeet/HackScout">Source</a>
+- **Bengaluru House Price Predictor**: End-to-end ML pipeline + full-stack app across 178 Bengaluru locations. <a href="https://house-prediction-wine.vercel.app">Demo</a>, <a href="https://github.com/z-lovejeet/house-prediction">Source</a>
+- **RepoMind**: AI-Powered Repository Intelligence System. <a href="https://github.com/z-lovejeet/RepoMind">Source</a>
+- **Crewmate**: Production-grade 15-agent autonomous enterprise fleet. <a href="https://github.com/z-lovejeet/Crewmate">Source</a>
+- **Deadlock Prevention Toolkit**: Simple Operating Systems (OS) simulation tool that demonstrates deadlock detection, prevention, and recovery. <a href="https://github.com/z-lovejeet/Deadlock-Prevention-Toolkit">Source</a>
 
-<p align="center">
-  <img src="./assets/status-panel.svg" width="100%" alt="Current Status" />
-</p>
+</details>
 
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-<br>
-
-<!-- ═══════════════════════════ ANALYTICS ═══════════════════════════ -->
-
-<p align="center">
-  <img src="./assets/metrics.svg" width="100%" alt="GitHub Metrics" />
-</p>
-
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-<br>
-
-<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,react,nextjs,threejs&theme=dark" alt="Core Technologies" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,postgres,supabase,prisma,docker,git&theme=dark" alt="Backend and DevOps" />
-
-</div>
-
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-<br>
-
-<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
-
-<p align="center">
-  <img src="./assets/projects.svg" width="100%" alt="Featured Projects" />
-</p>
-
-<br>
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-<br>
-
-<!-- ═══════════════════════════ ACTIVITY ═══════════════════════════ -->
-
-<div align="center">
-
-<img src="./assets/contribution-graph.svg" width="100%" alt="Contribution Graph" />
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/z-lovejeet/z-lovejeet/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
-</div>
-
-<br>
-
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer" />
-</p>
+<sub>Updated 22 December 2026. This page <a href="https://github.com/z-lovejeet/z-lovejeet/tree/main/scripts">rebuilds itself</a> every night from my repositories, commits and <a href="https://lovejeet.dev">portfolio</a>. Sky by ESO/S. Brunier, Moon by RenderX, Earth by Solar System Scope, all CC BY 4.0 (<a href="https://github.com/z-lovejeet/z-lovejeet/blob/main/scene/CREDITS.md">credits</a>).</sub>

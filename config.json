@@ -1,0 +1,19 @@
+{
+  "login": "z-lovejeet",
+  "utcOffsetMinutes": 330,
+  "portfolio": {
+    "repo": "space-portfolio",
+    "content": "src/data/content.ts"
+  },
+  "neverFeature": [
+    "z-lovejeet",
+    "space-portfolio",
+    "portfolio"
+  ],
+  "featureTopic": "featured",
+  "featuredCount": 6,
+  "hideSocial": [
+    "linkedin"
+  ],
+  "site": "https://lovejeet.dev"
+}

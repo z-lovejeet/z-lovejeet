@@ -1,0 +1,82 @@
+/* Type and colour follow lovejeet.dev: Jost Light for titles, IBM Plex Sans for reading, regolith tones on true black. */
+@font-face { font-family: Jost; src: url(/scene/fonts/jost.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: Plex; src: url(/scene/fonts/plex-sans.woff2) format('woff2'); font-weight: 100 700; }
+:root { --lunar: #ece9e3; --regolith: #b4afa6; --dust: #8c8880; --line: rgba(236, 233, 227, .16); --accent: #b7a2ff; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #000; color: var(--lunar); font: 400 15px/1.55 Plex, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow: hidden; }
+#stage { position: relative; width: var(--w); }
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+#page { position: relative; width: var(--w); }
+section { position: relative; padding: 56px 48px; }
+/* Keeps copy readable over the sky, and lets every section end in black so the slices join without a seam. */
+section::before { content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(#000 0, transparent 64px calc(100% - 64px), #000 100%), linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.62) 48%, transparent 72%); }
+#page { z-index: 0; }
+section.first::before { background: linear-gradient(transparent calc(100% - 90px), #000 100%), linear-gradient(90deg, rgba(0,0,0,.6), transparent 52%); }
+section.last::before { background: linear-gradient(#000 0, transparent 90px), linear-gradient(90deg, rgba(0,0,0,.6), transparent 55%); }
+h1, h2, h3 { font-family: Jost; font-weight: 300; }
+h1 { font-size: 92px; line-height: .94; letter-spacing: -.035em; margin-left: -4px; }
+h2 { font-size: 46px; line-height: 1.04; letter-spacing: -.02em; margin-left: -2px; }
+h3 { font-size: 25px; line-height: 1.2; letter-spacing: -.01em; font-weight: 400; }
+.lead { font-size: 20px; line-height: 1.5; margin-top: 24px; }
+.sub { color: var(--regolith); margin-top: 12px; max-width: 44ch; }
+.meta { font-size: 13px; line-height: 1.5; color: var(--dust); }
+.accent { color: var(--accent); }
+.row { border-top: 1px solid var(--line); }
+.readout { position: absolute; right: 28px; bottom: 24px; display: flex; gap: 10px; align-items: center; font-size: 13px; color: var(--dust); }
+.readout b { font-weight: 400; color: var(--regolith); }
+
+.hero { height: 540px; display: flex; flex-direction: column; justify-content: center; }
+.honors .list, .projects .list { margin-top: 34px; }
+.honors .row { display: grid; grid-template-columns: 104px 1fr; padding: 18px 0 20px; width: 500px; }
+.honors .row .meta { padding-top: 6px; }
+.honors p { color: var(--regolith); }
+.honors p b { color: var(--lunar); font-weight: 400; }
+.projects .row { width: 440px; padding: 17px 0 19px; }
+.projects .row p { color: var(--regolith); margin-top: 3px; }
+.projects .row .meta { margin-top: 6px; color: var(--dust); }
+.year .moons { position: relative; margin-top: 30px; height: 268px; }
+.year .moons canvas { position: absolute; }
+.year .moons span { position: absolute; left: 0; font-size: 13px; color: var(--dust); }
+.days { height: 790px; }
+.days::before { background: linear-gradient(#000 0, transparent 64px calc(100% - 230px), rgba(0,0,0,.75) calc(100% - 90px), #000 100%) !important; }
+.days .front { position: absolute; left: 0; right: 0; top: 628px; text-align: center; font-size: 13px; color: var(--dust); }
+.days .front::before { content: ''; display: block; width: 1px; height: 22px; margin: 0 auto 8px; background: var(--line); }
+.days .front b { display: block; font: 300 24px/1.25 Jost; letter-spacing: -.01em; color: var(--lunar); }
+.days dl { position: absolute; left: 48px; right: 48px; bottom: 26px; display: flex; justify-content: space-between; }
+.days dt { font-size: 13px; color: var(--dust); }
+.days dd { margin: 0; }
+.stack dl { margin-top: 32px; width: 560px; }
+.stack .row { display: grid; grid-template-columns: 132px 1fr; padding: 13px 0 14px; }
+.stack dt { font-size: 13px; line-height: 1.8; color: var(--dust); }
+.stack dd { margin: 0; }
+.stack span { white-space: nowrap; }
+.stack i { font-style: normal; font-size: 12px; color: var(--dust); margin-left: 4px; }
+.contact { height: 540px; }
+.contact .list { margin-top: 26px; width: 330px; }
+.contact .row { padding: 12px 0 13px; display: grid; grid-template-columns: 92px 1fr; }
+.contact .row .meta { line-height: 1.8; }
+
+/* Phones get their own layout, not a shrunken poster. */
+.phone section { padding: 44px 24px; }
+.phone h1 { font-size: 70px; }
+.phone h2 { font-size: 38px; }
+.phone h3 { font-size: 23px; }
+.phone .lead { font-size: 18px; margin-top: 18px; }
+.phone .hero { height: 620px; justify-content: flex-end; padding-bottom: 76px; }
+.phone section::before { background: linear-gradient(#000 0, transparent 64px calc(100% - 64px), #000 100%), rgba(0,0,0,.52); }
+.phone section.first::before { background: linear-gradient(transparent 36%, rgba(0,0,0,.72) 66%, #000 100%); }
+.phone section.last::before { background: linear-gradient(#000 0, transparent 90px), linear-gradient(rgba(0,0,0,.55), transparent 62%); }
+.phone .honors .row { width: auto; grid-template-columns: 1fr; }
+.phone .honors .row .meta { padding: 0 0 2px; }
+.phone .honors, .phone .projects { padding-top: 250px; }
+.phone .honors::before, .phone .projects::before { background: linear-gradient(#000 0, transparent 64px 200px, rgba(0,0,0,.62) 300px calc(100% - 64px), #000 100%) !important; }
+.phone .projects .row, .phone .stack dl { width: auto; }
+.phone .stack .row { grid-template-columns: 1fr; }
+.phone .contact { height: 700px; }
+.phone .contact .list { width: auto; }
+.phone .days { height: 760px; }
+.phone .days .front { top: 488px; }
+.phone .days dl { left: 24px; right: 24px; bottom: 30px; display: block; }
+.phone .days dl div { display: grid; grid-template-columns: 116px 1fr; border-top: 1px solid var(--line); padding: 9px 0; font-size: 14px; }
+.phone .readout { right: auto; left: 24px; bottom: 26px; }
